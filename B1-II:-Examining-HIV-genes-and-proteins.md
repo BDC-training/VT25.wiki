@@ -13,9 +13,7 @@ HIV (Human Immunodeficiency Virus) is a lentivirus (a type of retrovirus), i.e. 
 
 For many of the following exercises we will make use of programs that are part of the EMBOSS package (The European Molecular Biology Open Source Software Suite). Use any of these EMBOSS Explorer servers:
 
- * http://bio.biomedicine.gu.se/emboss
-
-If these are not available, look [here](http://emboss.sourceforge.net/servers/#explorer)
+ * https://www.bioinformatics.nl/cgi-bin/emboss/
 
 ## Open Reading Frames
 
