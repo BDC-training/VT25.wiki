@@ -7,7 +7,7 @@ The aim with this exercise is to learn how to use awk for table visualization an
 
 # The data
 
-The data used in this task are counts from a _Drosophila melanogaster_ (the fruitfly), obtained using RNA-seq (``Fly_B.counts``). It consists of 6 columns:
+The data used in this task are counts from a _Drosophila melanogaster_ (the fruitfly), obtained using RNA-seq (``Fly_B.counts``, you can find it at ``/home/courses/Unix/files/``). It consists of 6 columns:
 
 1. _Chromosome_  
 2. _Start_   
