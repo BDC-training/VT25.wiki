@@ -27,15 +27,16 @@ transcriptase). Each sequence reflects the origin of the clone:
 -->
 
 
-The first thing we need to do is to install [Clustalw2](http://clustal.org/download/current/), a program that will help us
+The first thing we need to do is to install [ClustalOmega](http://www.clustal.org/omega/), a program that will help us
 to align the sequences, so we can identify any differences. 
 
 * Go to the webpage
-* Download the ``Standalone 64-bit Linux binary (X.X.X9`` with ``wget``
+* Go to Download
+* Download the ``Standalone 64-bit Linux binary (X.X.X)`` with ``wget``
 * Follow the instructions from the website, under the ``Precompiled binaries``
-* Run ``clustalo --help`` to display the help menu and check that the program works
+* Run ``./clustalo --help`` to display the help menu and check that the program works
 
-To run ``clustalo`` via the command line without having to type the absolute path, open your ``~/.bashrc`` with a text editor and add the following line (don´t forget to add the correct path):
+To run ``./clustalo`` via the command line without having to type the absolute path, open your ``~/.bashrc`` with a text editor and add the following line (don´t forget to add the correct path):
 
 ```
 export PATH=/home/path_to_clustalo_installation/bin:$PATH
