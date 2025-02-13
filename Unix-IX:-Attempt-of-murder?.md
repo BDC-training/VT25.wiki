@@ -5,7 +5,7 @@
 enough evidence to support an attempt of murder. The data and the whole story can be
 found in this [article](http://www.ncbi.nlm.nih.gov/pubmed/12388776). You will also practice how to install some software**
 
-***a
+***
 <p align="center"><img src="https://github.com/bcfgothenburg/HT17/blob/master/tree.PNG" width="40%">
 
 <hr>
