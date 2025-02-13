@@ -88,7 +88,7 @@ chrY    3667352 6794    98
 *       0       0       383604
 -->
 
-Now we need to count how many reads lie within each gene, so we can quantify their expression level. There are of course, several ways/algorithms that count the number of reads mapped to a specific gene. In this exercise we compare two different counting approaches: [htseq](https://htseq.readthedocs.io/en/release_0.11.1/count.html#usage) and [featureCounts](http://bioinf.wehi.edu.au/featureCounts/). How these algorithms work is out of the scope of this course, but ask if you want to know more!.
+Now we need to count how many reads lie within each gene, so we can quantify their expression level. There are of course, several ways/algorithms that count the number of reads mapped to a specific gene. In this exercise we compare two different counting approaches: [htseq](https://htseq.readthedocs.io/en/release_0.11.1/count.html#usage) and [featureCounts](https://subread.sourceforge.net/featureCounts.html). How these algorithms work is out of the scope of this course, but ask if you want to know more!.
 
 Let's install ``featureCounts`` that is part of the [Subread package](http://subread.sourceforge.net/), a high-performance read alignment, quantification and mutation discovery tool.
 
